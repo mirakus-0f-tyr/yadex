@@ -189,6 +189,8 @@ yadex_SOURCES = \
 	t_prop.cc \
 	t_spin.cc \
 	t_spin.h \
+	undo.cc \
+	undo.h \
 	textures.cc \
 	textures.h \
 	things.cc \
@@ -239,4 +241,3 @@ yadex_SOURCES = \
 	ymemory.h \
 	ytime.cc \
 	ytime.h
-

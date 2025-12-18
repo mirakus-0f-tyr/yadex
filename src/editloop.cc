@@ -92,6 +92,7 @@ extern char HWCursor[];		/* Cirrus hardware cursor data */
 
 static int menubar_out_y1;	/* FIXME */
 
+int RedrawMap = 0;
 
 /* prototypes of private functions */
 static int SortLevels (const void *item1, const void *item2);
@@ -213,7 +214,6 @@ void EditorLoop (const char *levelname) /* SWAP! */
 {
 edit_t e;
 /* FIXME : all these variables should be moved to edit_t : */
-int    RedrawMap;
 bool   DragObject = false;
 int    oldbuttons;
 
